@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@noble/ed25519": "^3.0.0",
+    "@solana/web3.js": "^1.98.4",
+    "noble": "^1.9.1",
+    "tweetnacl": "^1.0.3"
+  }
+}
